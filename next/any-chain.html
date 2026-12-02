@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Any token, any chain: private assets on ZCrypt</title>
-  <meta name="description" content="ZCrypt is built to carry any token from any chain. Bitcoin is live today. Ethereum, USDT, DAI, Solana and others are on the roadmap, and each becomes a private asset once it is on ZCrypt.">
+  <meta name="description" content="ZCrypt is built to carry any token from any chain. Bitcoin and USDT are live today. Ethereum, DAI, Solana and others are on the roadmap, and each becomes a private asset once it is on ZCrypt.">
   <meta name="theme-color" content="#06080f">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="stylesheet" href="../brand/fonts.css">
   <link rel="stylesheet" href="../brand/tokens.css">
-  <link rel="stylesheet" href="next.css?v=11231522">
+  <link rel="stylesheet" href="next.css?v=12020906">
   <link rel="canonical" href="https://zcrypt.network/any-chain.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZCrypt">
   <meta property="og:title" content="Any token, any chain: private assets on ZCrypt">
-  <meta property="og:description" content="ZCrypt is built to carry any token from any chain. Bitcoin is live today. Ethereum, USDT, DAI, Solana and others are on the roadmap, and each becomes a private asset once it is on ZCrypt.">
+  <meta property="og:description" content="ZCrypt is built to carry any token from any chain. Bitcoin and USDT are live today. Ethereum, DAI, Solana and others are on the roadmap, and each becomes a private asset once it is on ZCrypt.">
   <meta property="og:url" content="https://zcrypt.network/any-chain.html">
   <meta property="og:image" content="https://zcrypt.network/og/any-chain.png">
   <meta property="og:image:type" content="image/png">
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@zcryptnetwork">
   <meta name="twitter:title" content="Any token, any chain: private assets on ZCrypt">
-  <meta name="twitter:description" content="ZCrypt is built to carry any token from any chain. Bitcoin is live today. Ethereum, USDT, DAI, Solana and others are on the roadmap, and each becomes a private asset once it is on ZCrypt.">
+  <meta name="twitter:description" content="ZCrypt is built to carry any token from any chain. Bitcoin and USDT are live today. Ethereum, DAI, Solana and others are on the roadmap, and each becomes a private asset once it is on ZCrypt.">
   <meta name="twitter:image" content="https://zcrypt.network/og/any-chain.png">
 </head>
 <body class="nxp">
@@ -55,7 +55,7 @@
   <div class="w ph">
     <p class="tag">Any token, any chain</p>
     <h1>Any token. <em>Any chain.</em></h1>
-    <p class="lede">ZCrypt is built to work with any token from any chain. Bitcoin is live today. Ethereum, USDT, DAI, Solana and others are on the roadmap. Once an asset is on ZCrypt, it is private.</p>
+    <p class="lede">ZCrypt is built to work with any token from any chain. Bitcoin and USDT are live today. Ethereum, DAI, Solana and others are on the roadmap. Once an asset is on ZCrypt, it is private.</p>
   </div>
 
   <section class="sx" id="idea"><div class="w">
@@ -73,8 +73,8 @@
       <div class="scroll"><table>
         <tr><th>From</th><th>Asset</th><th>On ZCrypt</th><th>Status</th></tr>
         <tr><td>Bitcoin</td><td>BTC</td><td>zBTC</td><td><b class="live-yes">Live</b> · <a href="bitcoin.html">How it works</a></td></tr>
+        <tr><td>Ethereum</td><td>USDT</td><td>zUSDT</td><td><b class="live-yes">Live</b> · in the wallet under Receive</td></tr>
         <tr><td>Ethereum</td><td>ETH</td><td>zETH</td><td>Roadmap</td></tr>
-        <tr><td>Ethereum and others</td><td>USDT</td><td>zUSDT</td><td>Roadmap</td></tr>
         <tr><td>Ethereum</td><td>DAI</td><td>zDAI</td><td>Roadmap</td></tr>
         <tr><td>Solana</td><td>SOL</td><td>zSOL</td><td>Roadmap</td></tr>
         <tr><td>BNB Chain</td><td>BNB</td><td>zBNB</td><td>Roadmap</td></tr>
@@ -95,6 +95,7 @@
         <li><b>Redeem.</b> To leave, you lock the z-asset, receive the original on its home chain, and the z-asset is destroyed.</li>
       </ol>
       <p>For Bitcoin this is running now: a Bitcoin light client inside ZCrypt's consensus checks every deposit. Each new chain gets the same treatment, with a verifier for that chain's own rules. That work is what the roadmap is.</p>
+      <p>USDT is live on a different footing. Bridge operators watch Ethereum, and two of them must agree before zUSDT is created or USDT is paid out. It does not yet have the in-consensus check that Bitcoin has.</p>
     </div>
   </div></section>
 
@@ -114,7 +115,8 @@
     <div><p class="n">05</p><h2>What is true today.</h2></div>
     <div class="body">
       <ul>
-        <li><b>Bitcoin is the one chain connected today.</b> The others in the table are planned and are not available yet.</li>
+        <li><b>Bitcoin and USDT are connected today.</b> USDT comes in from the Ethereum network only: sent on Tron or any other network, it will not arrive. The others in the table are planned and are not available yet.</li>
+        <li><b>The USDT bridge is run by operators.</b> Two must agree on every deposit and every payout. The USDT that backs zUSDT is held in a contract on Ethereum.</li>
         <li><b>Coming in and going out are public.</b> A deposit and a withdrawal happen on the home chain, where they can be seen. What happens in between, on ZCrypt, is private.</li>
         <li><b>You can already issue your own coin</b> directly on ZCrypt, with no bridge and no code. <a href="make-a-coin.html">Make your own coin</a></li>
       </ul>
@@ -135,7 +137,7 @@
     </div>
     <div class="base"><span class="by">ZCrypt · private digital cash · built by Echelon Labs LLC · open source, MIT</span><span class="nx-live" id="nx-live" hidden><i></i><span>zcrypt-1 live · block <b id="nx-height"></b></span></span></div>
   </footer>
-  <script src="fog.js?v=11231522"></script>
-  <script src="demo.js?v=11231522"></script>
+  <script src="fog.js?v=12020906"></script>
+  <script src="demo.js?v=12020906"></script>
 </body>
 </html>

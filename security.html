@@ -9,7 +9,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="brand/fonts.css">
   <link rel="stylesheet" href="brand/tokens.css">
-  <link rel="stylesheet" href="next.css?v=11231522">
+  <link rel="stylesheet" href="next.css?v=12020906">
   <link rel="canonical" href="https://zcrypt.network/security.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZCrypt">
@@ -135,7 +135,7 @@ lake env lean Axioms.lean   <span class="c"># fails on any unfinished proof or a
         <li><b>The model is written by hand.</b> It was transcribed from the code by reading it. A test fails if the circuit's layout drifts from the model, but the circuit model is not yet generated from the code automatically. Only a small core of the readable rule program, its range and balance checks, is extracted from the Rust by tools, and the no-inflation theorem is proved against that extract as well.</li>
         <li><b>The proofs cover the money rules.</b> Consensus, networking, the wallet and the bridge are tested and reviewed, not proven.</li>
         <li><b>The proofs are about counterfeiting, not privacy.</b> Privacy rests on the proof system's zero-knowledge property and on the size of the crowd.</li>
-        <li><b>The network is young.</b> It runs on <span data-live="valsword">two</span> validators today, with <span data-live="staked">20,005</span> ZCRYPT staked between them (the largest stake is <span data-live="topstake">50</span>% of the total). While the set is this small, the foundation's validator carries extra voting weight so the chain keeps running if another validator goes offline. That weight is removed automatically once other validators have staked 1,000,000 ZCRYPT between them with none holding more than a third. Anyone with 10,000 ZCRYPT can <a href="docs.html#validator">run one</a>.</li>
+        <li><b>The network is young.</b> It runs on <span data-live="valsword">three</span> validators today, with <span data-live="staked">30,185</span> ZCRYPT staked between them (the largest stake is <span data-live="topstake">34</span>% of the total). While the set is this small, the foundation's validator carries extra voting weight so the chain keeps running if another validator goes offline. That weight is removed automatically once other validators have staked 1,000,000 ZCRYPT between them with none holding more than a third. Anyone with 10,000 ZCRYPT can <a href="docs.html#validator">run one</a>.</li>
       </ul>
     </div>
   </div></section>
@@ -168,8 +168,8 @@ lake env lean Axioms.lean   <span class="c"># fails on any unfinished proof or a
     </div>
     <div class="base"><span class="by">ZCrypt · private digital cash · built by Echelon Labs LLC · open source, MIT</span><span class="nx-live" id="nx-live" hidden><i></i><span>zcrypt-1 live · block <b id="nx-height"></b></span></span></div>
   </footer>
-  <script src="fog.js?v=11231522"></script>
-  <script src="demo.js?v=11231522"></script>
+  <script src="fog.js?v=12020906"></script>
+  <script src="demo.js?v=12020906"></script>
   <script>
   document.querySelectorAll("pre").forEach(function (pre) {
     var b = document.createElement("button"); b.className = "copy"; b.type = "button"; b.textContent = "Copy";
